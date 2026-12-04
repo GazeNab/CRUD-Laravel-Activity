@@ -23,3 +23,22 @@
     <p class="center">No account yet? <a href="/register">Register</a></p>
 </div>
 @endsection
+
+
+
+
+
+<!-- PARA SA DATABASE -->
+<!-- CREATE DATABASE IF NOT EXISTS app-demo;
+USE app-demo;
+
+CREATE TABLE IF NOT EXISTS students (
+    id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
+    name VARCHAR(255) NOT NULL,
+    email VARCHAR(255) NOT NULL,
+    course VARCHAR(255) NOT NULL,
+    created_at TIMESTAMP NULL DEFAULT NULL,
+    updated_at TIMESTAMP NULL DEFAULT NULL,
+    PRIMARY KEY (id),
+    UNIQUE KEY students_email_unique (email)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci; -->
